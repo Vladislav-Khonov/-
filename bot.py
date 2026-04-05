@@ -25,7 +25,7 @@ from apscheduler.triggers.cron import CronTrigger
 # ─────────────────────────────────────────────
 # КОНФИГУРАЦИЯ
 # ─────────────────────────────────────────────
-BOT_TOKEN = "YOUR_BOT_TOKEN_HERE"   # ← вставь сюда токен от @BotFather
+BOT_TOKEN = "8755183540:AAHReXdr81tqziiTU1628wUIL-M6AOVOTTs"   # ← вставь сюда токен от @BotFather
 DEFAULT_TZ  = "Europe/Moscow"        # ← часовой пояс по умолчанию
 DB_PATH     = "reminders.db"
 
